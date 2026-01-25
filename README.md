@@ -28,16 +28,7 @@ Air-quality-forecaster/
 │   ├── test.csv                       # Test data (13,148 samples)
 │   └── sample_submission .csv         # Submission template
 ├── models/
-│   ├── feature_scaler.pkl             # Feature preprocessing scaler
-│   ├── target_scaler.pkl              # Target preprocessing scaler
-│   ├── gru_128_64.h5                  # Best performing GRU model
-│   ├── lstm_deep_128_64_32.h5         # Deep LSTM model
-│   ├── lstm_enhanced_64_32.h5         # Enhanced LSTM model
-│   ├── lstm_low_lr_128_64.h5          # Low learning rate LSTM
-│   └── lstm_rmsprop_128_64.h5         # RMSprop LSTM model
-├── submissions/
-│   └── submission_enhanced_fixed.csv  # Kaggle submission file
-└── reports/                           # Analysis reports (to be added)
+├── submissions/                         
 ```
 
 ### 🚀 Quick Start
@@ -58,7 +49,7 @@ Scikit-learn
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/yourusername/Air-quality-forecaster.git
+git clone https://github.com/Reennee/Air-quality-forecaster.git
 cd Air-quality-forecaster
 ```
 
